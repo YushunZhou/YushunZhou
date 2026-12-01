@@ -7,7 +7,7 @@ I run a precision machining company in Mexico, making high-precision parts for a
 ## 🔧 What I do
 
 - **Precision CNC machining** — complex machined components, connectors, shells and assemblies
-- **Quality systems** — ISO 13485, AS9100, ISO 9001
+- **Quality systems** — ISO 13485, AS9100, ISO 9001 ([certificate](certificates/ISO-9001-2015-certificate-EN.jpg) · [certificado](certificates/ISO-9001-2015-certificate-ES.jpg), valid until March 2028)
 - **Cross-border operations** — IMMEX-certified manufacturing in Mexico, China–Mexico supply chain and supplier management
 - **Team building** — growing a precision manufacturing team in Mexico
 
